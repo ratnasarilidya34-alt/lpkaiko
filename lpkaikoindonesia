@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LPK AIKO INDONESIA | Lembaga Pelatihan Bahasa Jepang</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#fef2f2',
+                            100: '#fee2e2',
+                            500: '#ef4444',
+                            600: '#dc2626', // Warna Merah Jepang
+                            700: '#b91c1c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Gaya khusus untuk background gambar utama */
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1528164344705-47542687000d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50">
+
+    <!-- Navigasi (Menu Atas) -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <a href="#" class="flex items-center gap-2 group">
+                        <div class="w-10 h-10 bg-primary-600 rounded-full flex items-center justify-center text-white font-bold text-xl group-hover:bg-primary-700 transition">
+                            A
+                        </div>
+                        <span class="font-bold text-xl tracking-tight text-gray-900 group-hover:text-primary-600 transition">LPK AIKO <span class="text-primary-600">INDONESIA</span></span>
+                    </a>
+                </div>
+
+                <!-- Menu Komputer/Laptop -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#beranda" class="text-gray-600 hover:text-primary-600 font-medium transition">Beranda</a>
+                    <a href="#tentang" class="text-gray-600 hover:text-primary-600 font-medium transition">Tentang Kami</a>
+                    <a href="#program" class="text-gray-600 hover:text-primary-600 font-medium transition">Program</a>
+                    <a href="#keunggulan" class="text-gray-600 hover:text-primary-600 font-medium transition">Keunggulan</a>
+                    <a href="#kontak" class="text-gray-600 hover:text-primary-600 font-medium transition">Kontak</a>
+                    <a href="#kontak" class="bg-primary-600 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-primary-700 transition shadow-lg shadow-primary-500/30">Daftar Sekarang</a>
+                </div>
+
+                <!-- Tombol Menu HP (Hamburger) -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-primary-600 focus:outline-none p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel Menu HP -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full left-0 shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#beranda" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50">Beranda</a>
+                <a href="#tentang" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50">Tentang Kami</a>
+                <a href="#program" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50">Program</a>
+                <a href="#keunggulan" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50">Keunggulan</a>
+                <a href="#kontak" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-gray-50">Kontak</a>
+                <a href="#kontak" class="block mt-4 text-center bg-primary-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-primary-700 transition">Daftar Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Bagian Beranda Utama (Hero) -->
+    <section id="beranda" class="hero-bg h-screen min-h-[600px] flex items-center justify-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="inline-block py-1 px-3 rounded-full bg-primary-500/20 text-white border border-primary-500/30 text-sm font-semibold tracking-wider mb-4 backdrop-blur-sm">
+                JALAN MENUJU MASA DEPAN CERAH
+            </span>
+            <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                Wujudkan Mimpimu Bekerja <br class="hidden md:block"/> & Kuliah di <span class="text-primary-500">Jepang</span>
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light">
+                LPK AIKO INDONESIA adalah lembaga pelatihan bahasa dan budaya Jepang terpercaya yang siap membantu Anda meraih sukses di negeri Sakura.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#program" class="bg-primary-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-primary-700 transition shadow-lg shadow-primary-500/40 text-lg">
+                    Lihat Program
+                </a>
+                <a href="#kontak" class="bg-white/10 backdrop-blur-md text-white border border-white/30 px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-gray-900 transition text-lg">
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang Kami -->
+    <section id="tentang" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative px-6">
+                    <img src="https://images.unsplash.com/photo-1577985043696-8bd54d9f093f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Siswa belajar bahasa Jepang" class="rounded-2xl shadow-2xl z-10 relative w-full">
+                    <!-- Elemen Dekorasi Hiasan -->
+                    <div class="absolute -bottom-4 right-0 w-32 h-32 md:w-48 md:h-48 bg-primary-100 rounded-2xl -z-0"></div>
+                    <div class="absolute -top-4 left-0 w-24 h-24 md:w-32 md:h-32 bg-gray-100 rounded-full -z-0"></div>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-1 bg-primary-600 rounded"></div>
+                        <h2 class="text-primary-600 font-bold uppercase tracking-wider text-sm">Tentang Kami</h2>
+                    </div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Mengenal LPK AIKO INDONESIA Lebih Dekat</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Berdiri dengan tujuan mulia untuk menjembatani talenta muda Indonesia dengan peluang karir dan pendidikan di Jepang. <strong>LPK AIKO INDONESIA</strong> tidak hanya mengajarkan bahasa, tetapi juga etos kerja, budaya, dan kedisiplinan ala Jepang.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-gray-50 p-5 rounded-xl border border-gray-100">
+                            <i class="fas fa-bullseye text-3xl text-primary-600 mb-3"></i>
+                            <h4 class="font-bold text-gray-900 mb-2">Visi Kami</h4>
+                            <p class="text-sm text-gray-600">Menjadi lembaga pelatihan bahasa Jepang terbaik yang mencetak SDM unggul, berkarakter, dan siap bersaing di kancah internasional.</p>
+                        </div>
+                        <div class="bg-gray-50 p-5 rounded-xl border border-gray-100">
+                            <i class="fas fa-rocket text-3xl text-primary-600 mb-3"></i>
+                            <h4 class="font-bold text-gray-900 mb-2">Misi Kami</h4>
+                            <p class="text-sm text-gray-600">Memberikan pendidikan berkualitas, membina mental kedisiplinan, dan memfasilitasi penyaluran kerja yang transparan.</p>
+                        </div>
+                    </div>
+                    <a href="#kontak" class="inline-flex items-center text-primary-600 font-semibold hover:text-primary-700 transition group">
+                        Konsultasi Gratis <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Program Pelatihan -->
+    <section id="program" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <div class="w-10 h-1 bg-primary-600 rounded"></div>
+                    <h2 class="text-primary-600 font-bold uppercase tracking-wider text-sm">Program Pilihan</h2>
+                    <div class="w-10 h-1 bg-primary-600 rounded"></div>
+                </div>
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Pilih Program Sesuai Tujuan Anda</h3>
+                <p class="text-gray-600">Kami menawarkan berbagai kelas yang dirancang khusus untuk memenuhi standar kelulusan dan kebutuhan industri di Jepang.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Program 1: Tokutei Ginou -->
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group flex flex-col">
+                    <div class="h-48 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Tokutei Ginou" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <div class="w-12 h-12 bg-primary-100 text-primary-600 rounded-xl flex items-center justify-center text-xl mb-6 -mt-14 relative z-10 border-4 border-white shadow-sm">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Tokutei Ginou (SSW)</h4>
+                        <p class="text-gray-600 mb-6 text-sm flex-grow">Program persiapan kerja untuk pekerja berketerampilan spesifik. Cocok bagi eks-magang atau pemula yang ingin langsung bekerja dengan visa SSW.</p>
+                        <ul class="space-y-2 mb-8">
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Bahasa Jepang JFT-Basic A2</li>
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Persiapan Ujian Skill (SSW)</li>
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Penyaluran ke Perusahaan Jepang</li>
+                        </ul>
+                        <a href="#kontak" class="block w-full text-center border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white py-2.5 rounded-lg font-bold transition">Pilih Program</a>
+                    </div>
+                </div>
+
+                <!-- Program 2: Magang -->
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group relative flex flex-col">
+                    <div class="absolute top-4 right-4 bg-primary-600 text-white text-xs font-bold px-3 py-1.5 rounded-full z-20 shadow-md">POPULER</div>
+                    <div class="h-48 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1524968133590-b18d2bd94119?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Program Magang" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <div class="w-12 h-12 bg-primary-100 text-primary-600 rounded-xl flex items-center justify-center text-xl mb-6 -mt-14 relative z-10 border-4 border-white shadow-sm">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Pemagangan (Ginou Jisshu)</h4>
+                        <p class="text-gray-600 mb-6 text-sm flex-grow">Program pemagangan resmi ke Jepang. Dapatkan pengalaman kerja, keterampilan, dan tabungan masa depan yang menjanjikan.</p>
+                        <ul class="space-y-2 mb-8">
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Bahasa Jepang Dasar (N5-N4)</li>
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Pelatihan Fisik & Mental (FMD)</li>
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Pengenalan Budaya & Etos Kerja</li>
+                        </ul>
+                        <a href="#kontak" class="block w-full text-center border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white py-2.5 rounded-lg font-bold transition">Pilih Program</a>
+                    </div>
+                </div>
+
+                <!-- Program 3: JLPT -->
+                <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group flex flex-col">
+                    <div class="h-48 bg-gray-200 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kelas Bahasa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <div class="w-12 h-12 bg-primary-100 text-primary-600 rounded-xl flex items-center justify-center text-xl mb-6 -mt-14 relative z-10 border-4 border-white shadow-sm">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-3">Persiapan JLPT (N5 - N3)</h4>
+                        <p class="text-gray-600 mb-6 text-sm flex-grow">Kelas khusus bagi Anda yang ingin fokus lulus ujian sertifikasi kemampuan bahasa Jepang (JLPT) untuk keperluan studi atau kerja.</p>
+                        <ul class="space-y-2 mb-8">
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Pemahaman Tata Bahasa & Kanji</li>
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Latihan Soal & Tryout Berkala</li>
+                            <li class="flex items-start text-sm text-gray-600"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Kelas Intensif / Reguler</li>
+                        </ul>
+                        <a href="#kontak" class="block w-full text-center border-2 border-primary-600 text-primary-600 hover:bg-primary-600 hover:text-white py-2.5 rounded-lg font-bold transition">Pilih Program</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Keunggulan -->
+    <section id="keunggulan" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Mengapa Memilih LPK AIKO INDONESIA?</h2>
+                <p class="text-gray-600">Fasilitas dan layanan terbaik untuk memastikan keberhasilan setiap siswa kami.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Poin Keunggulan -->
+                <div class="text-center p-6 rounded-2xl bg-gray-50 hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Sensei Berpengalaman</h4>
+                    <p class="text-sm text-gray-600">Pengajar profesional yang pernah tinggal, belajar, dan bekerja langsung di Jepang.</p>
+                </div>
+
+                <div class="text-center p-6 rounded-2xl bg-gray-50 hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Fasilitas Lengkap</h4>
+                    <p class="text-sm text-gray-600">Asrama yang nyaman, ruang kelas ber-AC, dan peralatan pendukung belajar yang memadai.</p>
+                </div>
+
+                <div class="text-center p-6 rounded-2xl bg-gray-50 hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Penyaluran Kerja Terjamin</h4>
+                    <p class="text-sm text-gray-600">Bekerja sama dengan banyak TSK/SO dan perusahaan langsung di Jepang.</p>
+                </div>
+
+                <div class="text-center p-6 rounded-2xl bg-gray-50 hover:bg-white hover:shadow-xl transition duration-300 border border-gray-100">
+                    <div class="w-16 h-16 bg-primary-100 text-primary-600 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">
+                        <i class="fas fa-book-reader"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 mb-2">Kurikulum Terpadu</h4>
+                    <p class="text-sm text-gray-600">Materi pembelajaran yang selalu di-update menyesuaikan standar ujian terkini di Jepang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner Ajakan Bertindak (Call to Action) -->
+    <section class="py-16 bg-primary-600">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-6">Siap Memulai Perjalanan Anda ke Jepang?</h2>
+            <p class="text-primary-100 mb-8 text-lg">Bergabunglah dengan ratusan siswa lainnya yang telah berhasil mewujudkan mimpi mereka bersama LPK AIKO INDONESIA.</p>
+            <div class="flex justify-center">
+                <a href="https://wa.me/6281234567890" target="_blank" class="bg-white text-primary-600 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition shadow-lg flex items-center justify-center gap-2 text-lg w-full sm:w-auto">
+                    <i class="fab fa-whatsapp text-2xl text-green-500"></i> Hubungi via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Kontak & Formulir -->
+    <section id="kontak" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- Informasi Kontak -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-1 bg-primary-600 rounded"></div>
+                        <h2 class="text-primary-600 font-bold uppercase tracking-wider text-sm">Hubungi Kami</h2>
+                    </div>
+                    <h3 class="text-3xl font-bold text-gray-900 mb-6">Mari Diskusikan Masa Depan Anda</h3>
+                    <p class="text-gray-600 mb-8">Punya pertanyaan mengenai program, biaya, atau persyaratan? Tim kami siap melayani dan memberikan informasi selengkapnya.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary-600 shadow-sm shrink-0">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Alamat Kantor</h4>
+                                <p class="text-gray-600 text-sm mt-1">Jl. Pendidikan No. 123, Kota Tangerang,<br>Banten, Indonesia 15000</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary-600 shadow-sm shrink-0">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Telepon & WhatsApp</h4>
+                                <p class="text-gray-600 text-sm mt-1">+62 812 3456 7890<br>(021) 9876 5432</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-primary-600 shadow-sm shrink-0">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Email</h4>
+                                <p class="text-gray-600 text-sm mt-1">info@lpkaikoindonesia.com<br>pendaftaran@lpkaikoindonesia.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulir Pendaftaran / Kontak -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Kirim Pesan / Tanya Program</h3>
+                    <form id="contactForm" class="space-y-5">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label for="nama" class="block text-sm font-medium text-gray-700 mb-1">Nama Lengkap</label>
+                                <input type="text" id="nama" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition bg-gray-50 focus:bg-white">
+                            </div>
+                            <div>
+                                <label for="telepon" class="block text-sm font-medium text-gray-700 mb-1">No. Telepon / WA</label>
+                                <input type="tel" id="telepon" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition bg-gray-50 focus:bg-white">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="program_minat" class="block text-sm font-medium text-gray-700 mb-1">Program yang Diminati</label>
+                            <select id="program_minat" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition bg-gray-50 focus:bg-white text-gray-700">
+                                <option value="">-- Silakan Pilih Program --</option>
+                                <option value="tokutei_ginou">Tokutei Ginou (SSW)</option>
+                                <option value="magang">Pemagangan (Ginou Jisshu)</option>
+                                <option value="jlpt">Persiapan JLPT</option>
+                                <option value="lainnya">Lainnya / Ingin Konsultasi Dulu</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="pesan" class="block text-sm font-medium text-gray-700 mb-1">Pesan / Pertanyaan Anda</label>
+                            <textarea id="pesan" rows="4" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition bg-gray-50 focus:bg-white resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary-600 text-white font-bold py-3.5 px-4 rounded-lg hover:bg-primary-700 transition duration-300 shadow-lg shadow-primary-500/30 flex justify-center items-center gap-2">
+                            Kirim Pesan Sekarang <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (Bagian Bawah Website) -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Branding Perusahaan -->
+                <div class="col-span-1 lg:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <div class="w-10 h-10 bg-primary-600 rounded-full flex items-center justify-center text-white font-bold text-xl">
+                            A
+                        </div>
+                        <span class="font-bold text-xl tracking-tight text-white">LPK AIKO <span class="text-primary-500">INDONESIA</span></span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Membimbing dan mengantarkan talenta Indonesia untuk meraih impian belajar dan bekerja di Jepang dengan dedikasi tinggi.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white transition">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tautan Pintas -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-800 pb-2">Jelajahi</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#beranda" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Beranda</a></li>
+                        <li><a href="#tentang" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Tentang Kami</a></li>
+                        <li><a href="#program" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Program Pelatihan</a></li>
+                        <li><a href="#keunggulan" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Keunggulan</a></li>
+                        <li><a href="#kontak" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Kontak & Pendaftaran</a></li>
+                    </ul>
+                </div>
+
+                <!-- Daftar Program -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-800 pb-2">Program Kami</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#program" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Tokutei Ginou (SSW)</a></li>
+                        <li><a href="#program" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Pemagangan Jepang</a></li>
+                        <li><a href="#program" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Persiapan JLPT N5-N3</a></li>
+                        <li><a href="#program" class="text-gray-400 hover:text-primary-500 transition text-sm flex items-center gap-2"><i class="fas fa-chevron-right text-xs"></i> Kelas Budaya & Etika</a></li>
+                    </ul>
+                </div>
+
+                <!-- Jam Kerja -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-800 pb-2">Jam Operasional</h4>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between text-sm text-gray-400">
+                            <span>Senin - Jumat:</span>
+                            <span class="text-white">08:00 - 17:00 WIB</span>
+                        </li>
+                        <li class="flex justify-between text-sm text-gray-400">
+                            <span>Sabtu:</span>
+                            <span class="text-white">08:00 - 13:00 WIB</span>
+                        </li>
+                        <li class="flex justify-between text-sm text-gray-400">
+                            <span>Minggu & Libur:</span>
+                            <span class="text-primary-500 font-semibold">Tutup</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm text-center md:text-left">
+                    &copy; <span id="year"></span> LPK AIKO INDONESIA. Hak Cipta Dilindungi.
+                </p>
+                <div class="flex gap-4 text-sm text-gray-500">
+                    <a href="#" class="hover:text-white transition">Syarat & Ketentuan</a>
+                    <a href="#" class="hover:text-white transition">Kebijakan Privasi</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Jendela Pop-up Sukses (Tersembunyi secara default) -->
+    <div id="successModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-gray-900/60 backdrop-blur-sm px-4">
+        <div class="bg-white rounded-2xl p-8 max-w-sm w-full text-center shadow-2xl transform scale-95 transition-transform duration-300" id="modalContent">
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-check text-4xl text-green-500"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Pesan Terkirim!</h3>
+            <p class="text-gray-600 mb-8">Terima kasih telah menghubungi LPK AIKO INDONESIA. Tim kami akan segera merespon pesan Anda melalui WhatsApp atau Email.</p>
+            <button id="closeModalBtn" class="w-full bg-primary-600 text-white font-bold py-3 rounded-lg hover:bg-primary-700 transition">
+                Tutup Peringatan
+            </button>
+        </div>
+    </div>
+
+    <!-- Script Javascript untuk interaksi website -->
+    <script>
+        // Update tahun otomatis di footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Logika untuk Menu HP (Mobile)
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuIcon = mobileMenuBtn.querySelector('i');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                mobileMenuIcon.classList.remove('fa-times');
+                mobileMenuIcon.classList.add('fa-bars');
+            } else {
+                mobileMenuIcon.classList.remove('fa-bars');
+                mobileMenuIcon.classList.add('fa-times');
+            }
+        });
+
+        // Menutup menu HP secara otomatis saat tautan diklik
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuIcon.classList.remove('fa-times');
+                mobileMenuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Efek bayangan pada Navigasi saat di-scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('py-0');
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('py-0');
+            }
+        });
+
+        // Logika saat Formulir Kontak dikirim
+        const contactForm = document.getElementById('contactForm');
+        const successModal = document.getElementById('successModal');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        const modalContent = document.getElementById('modalContent');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault(); // Mencegah halaman reload
+            
+            // Tampilkan Pop-up
+            successModal.classList.remove('hidden');
+            successModal.classList.add('flex');
+            
+            // Animasi pop-up membesar sedikit
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+
+            // Kosongkan isian formulir setelah dikirim
+            contactForm.reset();
+        });
+
+        // Fungsi menutup pop-up
+        const closeModal = () => {
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                successModal.classList.add('hidden');
+                successModal.classList.remove('flex');
+            }, 200);
+        };
+
+        // Tutup saat tombol di klik
+        closeModalBtn.addEventListener('click', closeModal);
+        
+        // Tutup saat area luar (background gelap) diklik
+        successModal.addEventListener('click', (e) => {
+            if (e.target === successModal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
